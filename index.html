@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet"  href="file.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Spider-Man Project | Suicide Prevention Initiative</title>
+    <!-- Load Inter font for modern look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Link to the external stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header and Navigation (Sticky on Scroll) -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo/Title -->
+                <a href="#" class="logo">
+                    The Spider-Man Project
+                </a>
+                
+                <!-- Desktop Navigation Links -->
+                <nav class="desktop-nav">
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#mission" class="nav-link">Our Mission</a>
+                    <a href="#resources" class="nav-link">Resources</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+
+                <!-- Immediate Help Button -->
+                <a href="#get-help" class="help-button">
+                    GET HELP NOW
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow">
+        
+        <!-- Hero Section: Main Call-to-Action -->
+        <section class="hero-section color-suit-blue">
+            <div class="container max-w-4xl">
+                <h1 class="hero-title">
+                    We All Wear The Mask. We All Need Help.
+                </h1>
+                <p class="hero-subtitle">
+                    Inspired by the resilience of Peter Parker, The Spider-Man Project provides strength, community, and vital resources for suicide prevention.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#resources" class="hero-btn btn-primary">
+                        Find Resources
+                    </a>
+                    <a href="#get-involved" class="hero-btn btn-secondary">
+                        Get Involved
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Spider-Man Quote 1: Responsibility -->
+        <section class="quote-section">
+            <div class="container max-w-4xl">
+                <p class="quote-text">
+                    "With great power comes great responsibility."
+                </p>
+                <p class="quote-author">- Spider-Man</p>
+                <p class="quote-context max-w-2xl">
+                    Your power is your voice. Our responsibility is to look out for one another.
+                </p>
+            </div>
+        </section>
+
+        <!-- Detailed About Section with Image -->
+        <section id="about" class="content-section">
+            <div class="container content-grid">
+                <!-- Image 1: Placeholder for "Strength in the Web" -->
+                <div class="content-image-box order-2 order-md-1">
+                    <img src="https://placehold.co/800x600/000000/FFFFFF?text=Strength+in+The+Web"
+                             alt="Abstract image of a spider web symbolizing connection and support.">
+                </div>
+                <!-- Text Content 1 -->
+                <div class="content-text-box order-1 order-md-2">
+                    <span class="content-subtitle">Our Foundation</span>
+                    <h2 class="content-title">What Is The Spider-Man Project?</h2>
+                    <p class="content-text">
+                        We use the enduring themes from Spider-Man—resilience, the burden of secrets, community, and unwavering hope—to destigmatize mental health conversations. Like Peter Parker, everyone faces immense struggles, but no one should have to face them alone.
+                    </p>
+                    <ul class="content-list">
+                        <li>Normalizing the need for help.</li>
+                        <li>Connecting individuals to professional crisis resources.</li>
+                        <li>Building a supportive, anonymous community.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Detailed Mission Section (Reversed Layout) with Image -->
+        <section id="mission" class="content-section mission-section">
+            <div class="container content-grid">
+                <!-- Text Content 2 -->
+                <div class="content-text-box order-2 order-md-1">
+                    <span class="content-subtitle text-blue-800">Why Spidey?</span>
+                    <h2 class="content-title">Embracing the Struggle Behind the Mask</h2>
+                    <p class="content-text">
+                        Spider-Man is relatable because he deals with loss, stress, self-doubt, and the pressure of responsibility. He shows us that even when you feel broken, you can still be a hero—to yourself and others.
+                    </p>
+                    <p class="content-text">
+                        This initiative focuses on the courage it takes to unmask, talk about your pain, and accept support from the web of people around you. Your vulnerability is your greatest strength.
+                    </p>
+                    <!-- Button with custom background hover effect -->
+                    <a href="#" class="content-btn">
+                        Read Our Full Story
+                    </a>
+                </div>
+
+                <!-- Image 2: Placeholder for "Unmasking Vulnerability" -->
+                <div class="content-image-box order-1 order-md-2">
+                    <img src="https://placehold.co/800x600/dc2626/FFFFFF?text=Unmasking+Vulnerability"
+                             alt="A stylized image of a hand reaching out for help.">
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote 2 & Crisis CTA Section -->
+        <section id="get-help" class="crisis-section color-crisis-red">
+            <div class="container max-w-5xl">
+                <p class="crisis-quote">
+                    "Anyone can wear the mask. You could wear the mask. If you didn't know that, I hope you do now."
+                </p>
+                <p class="crisis-author">— Miles Morales (Spider-Man)</p>
+                
+                <h3 class="crisis-title">You Are Not Alone. Immediate Help Is Available.</h3>
+
+                <!-- Crisis Line Buttons -->
+                <div class="crisis-grid">
+                    
+                    <!-- Button 1: Resource 1 -->
+                    <div class="crisis-card">
+                        <p class="card-title">988 Suicide & Crisis Lifeline</p>
+                        <a href="tel:988" class="card-link">
+                            Call or Text 988
+                        </a>
+                        <p class="card-note">Available 24/7 in the US.</p>
+                    </div>
+
+                    <!-- Button 2: Resource 2 -->
+                    <div class="crisis-card">
+                        <p class="card-title">Crisis Text Line</p>
+                        <a href="sms:741741" class="card-link" onclick="console.log('User is attempting to text. Provide instruction.');">
+                            Text HOME to 741741
+                        </a>
+                        <p class="card-note">Free, 24/7 support.</p>
+                    </div>
+                    
+                    <!-- Button 3: Resource 3 -->
+                    <div class="crisis-card">
+                        <p class="card-title">The Trevor Project</p>
+                        <a href="#" class="card-link" onclick="console.log('User is viewing Trevor Project resources.');">
+                            Visit Website
+                        </a>
+                        <p class="card-note">For LGBTQ young people.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Detailed Resources Section with Cards -->
+        <section id="resources" class="resources-section">
+            <div class="container">
+                <h2 class="resources-title">Comprehensive Resources</h2>
+                
+                <div class="resources-grid">
+                    
+                    <!-- Resource Card 1 -->
+                    <a href="#" class="resource-card">
+                        <h3 class="card-header">Learn The Signs</h3>
+                        <p class="card-text">
+                            Understanding warning signs is the first step in being a hero for someone else. We provide detailed guides on recognizing when a friend or loved one is struggling.
+                        </p>
+                        <span class="card-action">
+                            Read Guides <span>→</span>
+                        </span>
+                    </a>
+                    
+                    <!-- Resource Card 2 -->
+                    <a href="#" class="resource-card">
+                        <h3 class="card-header">Find Your Crew</h3>
+                        <p class="card-text">
+                            Connect with others who understand. Our moderated online forums and peer support groups foster a sense of belonging and provide non-judgmental space.
+                        </p>
+                        <span class="card-action">
+                            Join Community <span>→</span>
+                        </span>
+                    </a>
+                    
+                    <!-- Resource Card 3 -->
+                    <a href="#" class="resource-card">
+                        <h3 class="card-header">Therapy & Treatment</h3>
+                        <p class="card-text">
+                            Access directories for licensed mental health professionals, financial aid options, and guides on starting therapy. Professional help is heroic, not shameful.
+                        </p>
+                        <span class="card-action">
+                            View Directory <span>→</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer color-suit-blue">
+        <div class="container">
+            <p class="footer-title">The Spider-Man Project: Because Everyone Deserves a Second Chance.</p>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Privacy Policy</a>
+                <a href="#" class="footer-link">Support Our Work</a>
+                <a href="#" class="footer-link">Media Inquiries</a>
+            </div>
+            <p class="footer-disclaimer">&copy; 2024 The Spider-Man Project. This is an informational resource and does not replace professional medical advice. Always contact 988 or 911 in an emergency.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
